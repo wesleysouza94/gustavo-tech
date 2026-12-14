@@ -13,15 +13,15 @@ type Testimonial = {
 const testimonials: Testimonial[] = [
   {
     name: 'Lucas Ferreira',
-    text: 'Atendimento excelente e resolveram meu problema rapidinho! Super recomendo a Gustavo.Tech.',
+    text: 'Atendimento excelente o Gustavo resolveu meu problema rapidinho! Super recomendo a Gustavo.Tech.',
   },
   {
     name: 'Mariana Souza',
-    text: 'Meu PC Gamer voltou a voar! Ótimo profissional, muito atencioso.',
+    text: 'Meu PC Gamer voltou a voar! Nenhum outro técnico descobriu o problema e o Gustavo resolveu na hora.',
   },
   {
     name: 'Rafael Oliveira',
-    text: 'Serviço de qualidade e suporte incrível. Recomendo de olhos fechados!',
+    text: 'Serviço de qualidade e atendimento em casa, tudo funcionando novamente. Recomendo de mais o gusta!',
   },
 ]
 

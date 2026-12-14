@@ -5,7 +5,7 @@ export const site = {
     'Assistência técnica especializada em informática, com foco em PC Gamer, computadores e notebooks.',
   whatsappNumber: '5516997408020',
   whatsappMessage: 'Olá! Gostaria de solicitar atendimento técnico com a Gustavo.Tech.',
-  year: 2025,
+  year: new Date().getFullYear(),
   tagline: 'Tecnologia a seu favor. Sempre.',
   social: {
     instagram: 'https://instagram.com/',
